@@ -4,8 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=4, initial-scale=1.0">
     <title>Alarm App</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-        
+    <header>
+        <h1>Multiple Timer App</h1>
+    </header>
+
+    <main>
+        <div class="box">
+            <p>Set Time :</p>
+            <input type="number" id="hours" placeholder="hh" min="0" max="23" required>:
+            <input type="number" id="minutes" placeholder="mm" min="0" max="59" required>:
+            <input type="number" id="seconds" placeholder="ss" min="0" max="59" required>
+            <button id="setAlarm" type="submit">Set</button>
+        </div>
+
+        <h3>Current Timers</h3>
+
+        <p id="alarms"></p>
+
+        <script src="script.js"></script>
+    </main>
 </body>
 </html>
